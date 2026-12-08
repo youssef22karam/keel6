@@ -1,0 +1,608 @@
+/* Legendary Atelier tab & workspace theme — museum-grade obsidian, alabaster, and brushed 24K champagne gold. */
+
+.legendary-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #7c6936 !important;
+  font-weight: 550;
+}
+.legendary-nav-btn:hover {
+  color: #4f3f16 !important;
+}
+.legendary-nav-btn .crown-ico {
+  width: 13px;
+  height: 13px;
+  color: #b78d32;
+}
+.legendary-pill {
+  font: 500 6.5px/1 var(--mono);
+  letter-spacing: 0.9px;
+  padding: 2.5px 5px;
+  border-radius: 2px;
+  border: 1px solid #d5be82;
+  background: #f6eed9;
+  color: #7a5c1d;
+  transition: background 0.25s, color 0.25s, border-color 0.25s;
+}
+
+/* Smooth transitions when switching between Design studio and Legendary Atelier */
+.topbar,
+.sidebar,
+.statusbar {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+}
+
+/* ── Active Legendary Mode ─────────────────────────────────────────────────────────────────────────── */
+body.mode-legendary {
+  --leg-bg: #11141a;
+  --leg-surface: #171b23;
+  --leg-surface-2: #1e232e;
+  --leg-line: #282f3c;
+  --leg-ink: #f3ede0;
+  --leg-muted: #989386;
+  --leg-gold: #e4c36d;
+  --leg-gold-dim: #9c8244;
+  --leg-gold-soft: rgba(228, 195, 109, 0.14);
+  background: var(--leg-bg);
+  color: var(--leg-ink);
+}
+
+body.mode-legendary ::selection {
+  background: rgba(228, 195, 109, 0.34);
+  color: #fffaf0;
+}
+
+body.mode-legendary .topbar {
+  background: var(--leg-bg);
+  border-bottom-color: var(--leg-line);
+  color: var(--leg-ink);
+}
+body.mode-legendary .brand svg path[fill] {
+  fill: #24211a;
+}
+body.mode-legendary .brand svg {
+  color: var(--leg-gold);
+}
+body.mode-legendary .brand-caption {
+  border-left-color: #2f3644;
+  color: var(--leg-muted);
+}
+body.mode-legendary .topnav button {
+  color: #828792;
+}
+body.mode-legendary .topnav button:hover {
+  color: #dcd6c8;
+}
+body.mode-legendary .topnav button.active {
+  color: var(--leg-gold) !important;
+}
+body.mode-legendary .topnav button.active:after {
+  background: linear-gradient(90deg, #b88f38, #f2d88c, #b88f38);
+}
+body.mode-legendary .legendary-nav-btn .crown-ico {
+  color: var(--leg-gold);
+}
+body.mode-legendary .legendary-pill {
+  background: rgba(228, 195, 109, 0.16);
+  border-color: rgba(228, 195, 109, 0.45);
+  color: #f2d88c;
+}
+body.mode-legendary .text-button {
+  color: var(--leg-muted);
+}
+body.mode-legendary .text-button:hover {
+  color: var(--leg-ink);
+}
+body.mode-legendary .export-button {
+  border-color: #363d4d;
+  color: var(--leg-ink);
+  background: var(--leg-surface);
+}
+body.mode-legendary .export-button:hover {
+  background: var(--leg-surface-2);
+  border-color: var(--leg-gold-dim);
+}
+body.mode-legendary .menu {
+  background: #161a22;
+  border-color: #2c3342;
+  color: var(--leg-ink);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.48);
+}
+body.mode-legendary .menu h3 {
+  color: var(--leg-gold-dim);
+}
+body.mode-legendary .menu button:hover {
+  background: #212734;
+}
+body.mode-legendary .menu small {
+  color: #868b96;
+}
+body.mode-legendary .menu hr {
+  border-top-color: #282f3c;
+}
+body.mode-legendary .scene-menu button.chosen:after {
+  background: var(--leg-gold);
+}
+
+/* Sidebar */
+body.mode-legendary .sidebar {
+  background: var(--leg-bg);
+  border-right-color: var(--leg-line);
+  scrollbar-color: #363d4d transparent;
+}
+body.mode-legendary .section-index {
+  color: var(--leg-gold-dim);
+}
+body.mode-legendary .sidebar h1 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 27px;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: -0.2px;
+  color: var(--leg-ink);
+  margin: 10px 0 18px;
+}
+body.mode-legendary .field-label {
+  color: #dbd4c6;
+}
+body.mode-legendary .field-label small {
+  color: #7d818b;
+}
+body.mode-legendary .budget-field {
+  background: var(--leg-surface);
+  border-color: #2f3644;
+  color: var(--leg-ink);
+}
+body.mode-legendary .budget-field:focus-within {
+  border-color: var(--leg-gold);
+  box-shadow: 0 0 0 3px rgba(228, 195, 109, 0.14);
+}
+body.mode-legendary .budget-field > span {
+  color: var(--leg-gold-dim);
+}
+body.mode-legendary .presets button {
+  border-color: #29303d;
+  color: #969a9f;
+  background: var(--leg-surface);
+}
+body.mode-legendary .presets button:hover {
+  background: var(--leg-surface-2);
+  color: var(--leg-ink);
+  border-color: #464e5f;
+}
+body.mode-legendary .presets button.active {
+  background: var(--leg-gold-soft);
+  border-color: var(--leg-gold-dim);
+  color: #f3da91;
+}
+body.mode-legendary .seed-field {
+  background: var(--leg-surface);
+  border-color: #2f3644;
+}
+body.mode-legendary .seed-field > span {
+  color: var(--leg-gold-dim);
+}
+body.mode-legendary .seed-field button {
+  border-left-color: #282f3c;
+  color: var(--leg-gold);
+}
+body.mode-legendary .seed-field button:hover {
+  background: var(--leg-surface-2);
+}
+body.mode-legendary .generate {
+  background: linear-gradient(135deg, #ebd082 0%, #cda248 100%);
+  border: 1px solid #f2dc9b;
+  color: #15120a;
+  font-weight: 650;
+  box-shadow: 0 4px 18px rgba(212, 170, 76, 0.22);
+}
+body.mode-legendary .generate:hover {
+  background: linear-gradient(135deg, #f3da92 0%, #d8ad52 100%);
+}
+body.mode-legendary .randomize {
+  border-color: #303746;
+  background: var(--leg-surface);
+  color: #e4ddce;
+}
+body.mode-legendary .randomize:hover {
+  background: var(--leg-surface-2);
+  border-color: var(--leg-gold-dim);
+}
+
+/* Signature Commissions bar (5 curated value tiers) */
+.legendary-signatures {
+  margin: 0 0 18px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #242a36;
+}
+.sig-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  color: #a68b4a;
+}
+.sig-hint {
+  color: #707582;
+}
+.sig-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+}
+.sig-btn {
+  padding: 6px 2px;
+  border-radius: 3px;
+  border: 1px solid #2b3240;
+  background: #171b23;
+  color: #c8c1b2;
+  font: 500 8px/1.2 "DM Sans", sans-serif;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.sig-btn small {
+  font: 400 6.5px var(--mono);
+  color: #848891;
+}
+.sig-btn:hover {
+  border-color: #b79546;
+  background: #202530;
+  color: #f6eedc;
+}
+.sig-btn.active {
+  border-color: #e4c36d;
+  background: rgba(228, 195, 109, 0.16);
+  color: #f5de9a;
+}
+.sig-btn.active small {
+  color: #e4c36d;
+}
+
+/* Bespoke Atelier Curation section */
+.legendary-curation {
+  border-top: 1px solid #282f3c;
+  margin-top: 20px;
+  padding-top: 16px;
+}
+.leg-reset-btn {
+  font: 500 7.5px var(--mono);
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #9c8244;
+  padding: 2px 6px;
+  border: 1px solid #323743;
+  border-radius: 2px;
+}
+.leg-reset-btn:hover {
+  color: #f2d88c;
+  border-color: #9c8244;
+}
+.leg-field-label {
+  margin: 12px 0 6px !important;
+}
+.leg-select {
+  margin: 0 !important;
+}
+body.mode-legendary .finish-select {
+  background: var(--leg-surface);
+  border-color: #2f3644;
+  color: var(--leg-ink);
+}
+body.mode-legendary .finish-select option {
+  background: #171b23;
+  color: #f3ede0;
+}
+
+/* 18 House Livery Palette Swatches */
+.house-swatches {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-top: 4px;
+}
+.house-chip {
+  height: 24px;
+  border-radius: 3px;
+  border: 1px solid #353c4c;
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.house-chip:hover {
+  transform: translateY(-1px) scale(1.06);
+  border-color: #e4c36d;
+  z-index: 2;
+}
+.house-chip.active {
+  border-color: #f5de9a;
+  box-shadow: 0 0 0 2px #11141a, 0 0 0 3.5px #e4c36d;
+  z-index: 3;
+}
+.house-chip.auto-chip {
+  background: conic-gradient(from 45deg, #0d264d, #9b191d, #0b4237, #e4c36d, #2d123a, #0d264d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.house-chip.auto-chip span {
+  font: 600 6.5px var(--mono);
+  color: #fff;
+  background: rgba(15, 18, 24, 0.72);
+  padding: 1px 3px;
+  border-radius: 2px;
+}
+.house-chip .chip-leaf {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 44%;
+  height: 100%;
+  clip-path: polygon(45% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Specs, Fitout, Equipment, Footer in Legendary Mode */
+body.mode-legendary .spec-section,
+body.mode-legendary .fitout-section,
+body.mode-legendary .equipment {
+  border-top-color: var(--leg-line);
+}
+body.mode-legendary .tier-number {
+  color: var(--leg-gold);
+}
+body.mode-legendary .tier-heading small {
+  color: var(--leg-muted);
+}
+body.mode-legendary .tier-scale i {
+  background: #232934;
+}
+body.mode-legendary .tier-scale .filled {
+  background: #7f6936;
+}
+body.mode-legendary .tier-scale .current {
+  background: linear-gradient(90deg, #cda248, #f2d88c);
+}
+body.mode-legendary .spec-row dt {
+  color: #8b8f98;
+}
+body.mode-legendary .spec-row dd {
+  color: #f0e9da;
+}
+body.mode-legendary #spec-pattern,
+body.mode-legendary #spec-house {
+  color: #e8cc7c;
+}
+body.mode-legendary .refit-button {
+  color: var(--leg-gold);
+}
+body.mode-legendary .refit-button:hover {
+  color: #f7e3a8;
+}
+body.mode-legendary .toggle-row {
+  color: #dfd8c9;
+}
+body.mode-legendary .toggle-row input {
+  background: #2b3240;
+}
+body.mode-legendary .toggle-row input:checked {
+  background: #c79f48;
+}
+body.mode-legendary .equipment ul {
+  color: #9e998c;
+}
+body.mode-legendary .engineering-note,
+body.mode-legendary .sidebar-footer {
+  color: #6d717c;
+}
+body.mode-legendary .sidebar-footer button:hover {
+  color: var(--leg-gold);
+}
+body.mode-legendary .statusbar {
+  background: #0e1116;
+  border-top-color: var(--leg-line);
+  color: #848892;
+}
+body.mode-legendary .statusbar .live-dot {
+  background: var(--leg-gold);
+}
+body.mode-legendary .status-center {
+  color: #a98f50;
+  letter-spacing: 0.7px;
+}
+body.mode-legendary .status-right .slash {
+  color: #363d4d;
+}
+
+/* Viewport Typography & Gilded Badge in Legendary Mode */
+body.mode-legendary .model-name-row h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 46px;
+  font-weight: 500;
+  letter-spacing: -0.4px;
+  line-height: 1.04;
+}
+body.mode-legendary .bridge-heading h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 34px;
+  font-weight: 500;
+  font-style: italic;
+}
+body.mode-legendary .viewport .live-dot {
+  background: #d8ae4e;
+  box-shadow: 0 0 0 3px rgba(216, 174, 78, 0.22);
+}
+.leg-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: 2px;
+  border: 1px solid rgba(183, 141, 50, 0.55);
+  background: rgba(20, 22, 28, 0.72);
+  color: #f3da91;
+  font: 500 7px/1.1 var(--mono);
+  letter-spacing: 1px;
+  backdrop-filter: blur(6px);
+}
+.leg-badge svg {
+  width: 8px;
+  height: 8px;
+  color: #f3da91;
+}
+.leg-meta-extra {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  font-weight: 500;
+}
+body.mode-legendary .view-switch {
+  background: rgba(18, 22, 29, 0.88);
+  border-color: rgba(228, 195, 109, 0.28);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
+}
+body.mode-legendary .view-switch button {
+  color: #9e9c96;
+}
+body.mode-legendary .view-switch button:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #f3ede0;
+}
+body.mode-legendary .view-switch button.active {
+  background: linear-gradient(135deg, #e5c673, #c4983f);
+  color: #15120a;
+  font-weight: 600;
+}
+body.mode-legendary .save-button.saved {
+  color: #c99d3b;
+}
+body.mode-legendary .save-button.saved svg {
+  fill: rgba(228, 195, 109, 0.45);
+}
+body.mode-legendary .palette i {
+  height: 5px;
+  width: 22px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+body.mode-legendary .toast {
+  background: #171b23;
+  border-color: #a98942;
+  color: #f5efe2;
+}
+body.mode-legendary dialog {
+  background: #141820;
+  border-color: #2f3644;
+  color: #f3ede0;
+}
+body.mode-legendary .dialog-head .eyebrow,
+body.mode-legendary .help-step > span {
+  color: var(--leg-gold);
+}
+body.mode-legendary .dialog-intro,
+body.mode-legendary .help-step p,
+body.mode-legendary .dialog-footnote,
+body.mode-legendary .fleet-item p {
+  color: #96938a;
+}
+body.mode-legendary .close-dialog:hover {
+  background: #232936;
+}
+body.mode-legendary .fleet-item,
+body.mode-legendary .shortcuts {
+  border-color: #282f3c;
+}
+body.mode-legendary kbd {
+  border-color: #3a4252;
+  color: #e4c36d;
+}
+body.mode-legendary .mobile-brief {
+  background: rgba(18, 22, 29, 0.9);
+  border-color: rgba(228, 195, 109, 0.35);
+  color: #f3ede0;
+}
+body.mode-legendary .viewport.afloat .model-name-row h2 {
+  color: #141d21;
+  text-shadow: 0 1px 16px rgba(255, 250, 240, 0.45);
+}
+body.mode-legendary .viewport.night .model-name-row h2,
+body.mode-legendary .viewport.night .overline,
+body.mode-legendary .viewport.night .model-meta,
+body.mode-legendary .viewport.night .scene-button,
+body.mode-legendary .viewport.night .orbit-hint,
+body.mode-legendary .viewport.night .scale-mark,
+body.mode-legendary .viewport.night .tool-button,
+body.mode-legendary .viewport.night #hull-label {
+  color: #f2ece0;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+}
+.viewport.night .model-name-row h2,
+.viewport.night .overline,
+.viewport.night .model-meta,
+.viewport.night .scene-button,
+.viewport.night .orbit-hint,
+.viewport.night .scale-mark,
+.viewport.night .tool-button,
+.viewport.night #hull-label {
+  color: #e9efe4;
+}
+.viewport.night .scale-mark .rule {
+  border-color: rgba(242, 236, 224, 0.65);
+}
+.viewport.night .scale-mark .rule:after {
+  background: rgba(242, 236, 224, 0.65);
+}
+.viewport.night .save-button {
+  color: #e8d9b0;
+}
+
+/* Fleet card legendary badge */
+.fleet-item.is-legendary {
+  border-top: 2px solid #d4ae52;
+  padding-top: 10px;
+}
+.fleet-leg-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font: 500 7px/1 var(--mono);
+  letter-spacing: 0.9px;
+  padding: 2.5px 6px;
+  border-radius: 2px;
+  background: rgba(212, 174, 82, 0.16);
+  border: 1px solid rgba(212, 174, 82, 0.5);
+  color: #b98a22;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+body.mode-legendary .fleet-leg-tag {
+  color: #f3da91;
+}
+.fleet-item.is-legendary h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 21px;
+  letter-spacing: 0;
+}
+
+@media (max-width: 820px) {
+  .legendary-pill {
+    display: none;
+  }
+  body.mode-legendary .model-name-row h2 {
+    font-size: 36px;
+  }
+}
+@media (max-width: 640px) {
+  .legendary-nav-btn .crown-ico {
+    width: 11px;
+    height: 11px;
+  }
+  .house-swatches {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  body.mode-legendary .model-name-row h2 {
+    font-size: 32px;
+  }
+}
